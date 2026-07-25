@@ -1,3 +1,5 @@
+// Static site with no backend — form submits via mailto:, which requires the
+// visitor's browser to have a mail client configured. Known limitation, not a bug.
 (function () {
   var form = document.querySelector('form.rfq');
   if (!form) return;
@@ -13,14 +15,14 @@
 
     var subject = 'RFQ from ' + (company || name || 'website enquiry');
     var bodyLines = [
-      'Name: ' + name,
-      'Company: ' + company,
-      'Phone: ' + phone,
-      'Email: ' + email,
-      'Component / quantity: ' + component,
+      name && 'Name: ' + name,
+      company && 'Company: ' + company,
+      phone && 'Phone: ' + phone,
+      email && 'Email: ' + email,
+      component && 'Component / quantity: ' + component,
       '',
       message
-    ];
+    ].filter(function (line) { return line !== false; });
     var mailto = 'mailto:sharathlakshmiforgings@gmail.com'
       + '?subject=' + encodeURIComponent(subject)
       + '&body=' + encodeURIComponent(bodyLines.join('\n'));
