@@ -117,6 +117,7 @@ footer.foundry .foot-grid{
 footer.foundry .foot-grid a{ color: var(--forge-paper); text-decoration:none; }
 footer.foundry .foot-grid a:hover{ color: var(--forge-ember); }
 footer.foundry .mark{ font-family: var(--mono); color: var(--forge-paper); font-weight:700; margin-bottom:0.5rem; display:block; }
+footer.foundry address{ font-style: normal; }
 
 /* ---- Contact / form ---- */
 .contact-grid{ display:grid; grid-template-columns: minmax(0,1fr) minmax(280px, 380px); gap: 2.5rem; align-items:start; }
