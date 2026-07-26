@@ -79,6 +79,9 @@ a:focus-visible{ outline: 2px solid var(--ember); outline-offset: 2px; }
 }
 .btn:hover, .btn:focus-visible{ background: var(--forge-ember-hover); }
 
+.btn.btn-ember{ background: var(--ember); color:#fff; }
+.btn.btn-ember:hover, .btn.btn-ember:focus-visible{ background: var(--ember-hover); }
+
 .stat-strip{ display:grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); }
 .stat-strip .stat{ padding: 1.7rem 1.5rem 1.7rem 0; border-right: 1px solid var(--forge-line); }
 .stat-strip .stat:last-child{ border-right:none; }
