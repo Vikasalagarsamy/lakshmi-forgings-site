@@ -140,6 +140,7 @@ form.rfq input:focus-visible, form.rfq textarea:focus-visible{ outline:2px solid
 form.rfq textarea{ min-height:120px; resize:vertical; }
 form.rfq .btn{ align-self:flex-start; background: var(--ember); color:#fff; }
 form.rfq .btn:hover, form.rfq .btn:focus-visible{ background: var(--ember-hover); }
+form.rfq .req{ color: var(--ember); }
 
 @media (max-width: 640px){
   .stat-strip .stat{ border-right:none; border-bottom:1px solid var(--forge-line); }
