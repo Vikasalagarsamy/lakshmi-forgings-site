@@ -14,15 +14,14 @@
     var message = form.querySelector('#message').value.trim();
 
     var subject = 'RFQ from ' + (company || name || 'website enquiry');
-    var bodyLines = [
+    var fieldLines = [
       name && 'Name: ' + name,
       company && 'Company: ' + company,
       phone && 'Phone: ' + phone,
       email && 'Email: ' + email,
-      component && 'Component / quantity: ' + component,
-      '',
-      message
-    ].filter(function (line) { return line !== false; });
+      component && 'Component / quantity: ' + component
+    ].filter(Boolean);
+    var bodyLines = fieldLines.concat(['', message]);
     var mailto = 'mailto:sharathlakshmiforgings@gmail.com'
       + '?subject=' + encodeURIComponent(subject)
       + '&body=' + encodeURIComponent(bodyLines.join('\n'));
